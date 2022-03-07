@@ -1,3 +1,8 @@
+**Ogólne Informacje**
+Język: C#
+Osoby biorące udział w projekcie: Karol Fryś, Juliusz Wiaderek, Bartosz Mączyński
+
+
 **Zarys gry**
 - 
 - Gra odbywać będzie się na planszy dwuwymiarowej podzielonej na kwadraty. 
